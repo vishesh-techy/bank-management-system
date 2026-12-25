@@ -1,6 +1,6 @@
 # Bank Management System
 
-My first programming project, from 2023. It's a small Python program that runs in the terminal, and it's what got me interested in programming.
+My first programming project, from 2023. It's a small Python program that runs in the terminal, and its what got me into programming.
 
 You can create an account, deposit money, withdraw money and check the balance.
 
@@ -39,6 +39,6 @@ Deposited 500.0 successfully. New balance : 20500.0
 
 - Accounts are kept in memory, so they're gone when you close the program.
 - Typing letters where it asks for an amount will crash it.
-- I've left it simple on purpose. The code was copied back from my 2023 project report. The part that was missing (withdraw, check balance and the menu) was rewritten with Claude's help.
+- I've left it simple on purpose. The code was copied back from my 2023 project report. The part that was missing (withdraw, check balance and the menu) was rewritten with some AI help.
 
 MIT license.
